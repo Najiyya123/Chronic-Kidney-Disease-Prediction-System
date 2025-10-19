@@ -1,5 +1,4 @@
 # Chronic-Kidney-Disease-Prediction-System
-# 🩺 Chronic Kidney Disease Prediction
 
 This project focuses on predicting **Chronic Kidney Disease (CKD)** using multiple Machine Learning classifiers.  
 It includes Exploratory Data Analysis (EDA), Data Preprocessing, Feature Encoding, and Model Building using several algorithms.
